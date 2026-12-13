@@ -221,6 +221,19 @@
 
   openHashTarget();
   addEventListener('hashchange', openHashTarget);
+
+  // Closing a taller project above the one just opened can move its heading off screen.
+  document.querySelectorAll('.academic details > summary').forEach((summary) => {
+    summary.addEventListener('click', () => {
+      requestAnimationFrame(() => {
+        const project = summary.parentElement;
+        if (project.open && summary.getBoundingClientRect().top < 0) {
+          project.scrollIntoView({ block: 'start' });
+        }
+      });
+    });
+  });
+
   reducedMotion.addEventListener?.('change', () => {
     if (reducedMotion.matches) {
       motionEnabled = false;

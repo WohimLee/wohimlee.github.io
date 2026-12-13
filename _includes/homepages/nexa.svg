@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 396 200" role="img" aria-labelledby="architecture-title">
+  <title id="architecture-title" data-i18n="academic.diagram">眼镜、手机和电脑通过网关接入。Reflex 负责实时对话，Cortex 负责后台任务。</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Glasses, phone and laptop -->
+    <g transform="translate(64 28)">
+      <path d="M-34 -2L-20 -18Q-16 -22 -10 -18M34 -2L20 -18Q16 -22 10 -18"/>
+      <path d="M-35 -5Q-20 -10 -5 -5Q0 -3 5 -5Q20 -10 35 -5L32 8Q30 14 23 14H14Q7 14 5 5L4 1Q0 -2 -4 1L-5 5Q-7 14 -14 14H-23Q-30 14 -32 8Z" fill="var(--paper)"/>
+      <path d="M-29 -1L-24 -2M22 -2L27 -1" stroke-width="2.8"/>
+    </g>
+    <rect x="186" y="4" width="24" height="42" rx="5"/>
+    <path d="M195 8H201M194 42H202"/>
+    <g transform="translate(332 28)">
+      <rect x="-23" y="-18" width="46" height="30" rx="2"/>
+      <path d="M-23 12L-29 17H29L23 12M-4 14H4"/>
+    </g>
+    <!-- Routing -->
+    <path stroke="var(--wire)" stroke-width="1.2" d="M64 58V66Q64 76 74 76H322Q332 76 332 66V58M198 58V89M198 117V134M100 148V144Q100 134 110 134H286Q296 134 296 144V148"/>
+    <g fill="var(--accent)" stroke="none">
+      <circle cx="198" cy="76" r="3"/>
+      <circle cx="198" cy="134" r="3"/>
+    </g>
+    <g stroke="var(--accent)" stroke-width="1.6">
+      <path d="M34 163V167M39 159V171M44 154V176M49 160V170M54 157V173M59 163V167"/>
+      <path d="M241 158L258 165L241 173Z"/>
+      <g fill="var(--paper)">
+        <circle cx="241" cy="158" r="3.5"/>
+        <circle cx="241" cy="173" r="3.5"/>
+        <circle cx="258" cy="165" r="3.5"/>
+      </g>
+    </g>
+  </g>
+  <g fill="currentColor" font-size="17" font-weight="500" lang="en">
+    <text x="198" y="109" text-anchor="middle">Gateway</text>
+    <text x="72" y="170">Reflex</text>
+    <text x="273" y="170">Cortex</text>
+  </g>
+  <g fill="var(--muted)" font-size="13">
+    <text x="72" y="192" data-i18n="academic.live">实时对话</text>
+    <text x="273" y="192" data-i18n="academic.tasks">后台任务</text>
+  </g>
+</svg>

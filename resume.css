@@ -1,0 +1,56 @@
+.resume { max-width: 1010px; }
+.resume-intro { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 18px; margin-block: 50px 22px; }
+.resume h1 { font-size: clamp(46px, 7vw, 72px); }
+.resume h1:lang(zh) { font: 600 clamp(38px, 5vw, 52px)/1.2 "PingFang SC", "Microsoft YaHei", sans-serif; letter-spacing: .04em; }
+.resume address { display: grid; color: var(--accent); font-style: normal; }
+.resume .overview { font-size: 17px; max-width: 78ch; }
+.resume article + article { border-top: 1px solid var(--line); }
+.resume .cases article { padding-block: 24px; }
+.resume ul { margin: 12px 0 0; padding-left: 20px; color: var(--muted); }
+.resume li + li { margin-top: 9px; }
+.resume strong { margin-right: 8px; color: var(--ink); font-weight: 550; }
+.resume .skills dl { margin-top: 16px; }
+.resume .skills dl > div { display: grid; grid-template-columns: 22% 1fr; gap: 22px; margin-top: 8px; }
+.resume dt { font-weight: 550; }
+.resume dd { color: var(--muted); }
+
+@media screen and (max-width: 720px) {
+  .resume-intro { margin-top: 32px; }
+  .resume .overview { font-size: 16px; }
+  .resume .skills dl > div { grid-template-columns: 1fr; gap: 2px; }
+}
+@media screen and (max-width: 400px) {
+  .resume .site-header { flex-wrap: wrap; }
+  .resume .site-header nav { order: 1; flex-basis: 100%; justify-content: space-between; }
+}
+
+@page { size: A4; margin: 16mm 17mm; }
+@media print {
+  .resume {
+    --ink: #111;
+    --muted: #292929;
+    --accent: #234438;
+    display: block;
+    padding: 0;
+    min-height: 0;
+    background: white;
+    font-size: 10.5pt;
+    line-height: 1.48;
+  }
+  .resume .site-header, .resume .site-footer, .resume .skip-link, .resume #nexa .references { display: none; }
+  .resume .references { margin-top: 6pt; font-size: 9pt; }
+  .resume .references a { text-decoration: none; }
+  .resume .references [aria-hidden] { display: none; }
+  .resume main { padding: 0; }
+  .resume .resume-intro { margin: 0 0 12pt; }
+  .resume h1, .resume h1:lang(zh) { font-size: 30pt; }
+  .resume .role, .resume .overview { font-size: 11pt; }
+  .resume main > section:not(.hero) { padding-top: 10pt; margin-top: 16pt; }
+  .resume h2 { font-size: 14pt; break-after: avoid; }
+  .resume h3 { font-size: 12pt; }
+  .resume h3 span + span { font-size: 10pt; }
+  .resume .period { font-size: 9pt; }
+  .resume .entry, .resume .cases article { break-inside: avoid; padding-block: 10pt; }
+  .resume main > section.cases { break-before: page; margin-top: 0; }
+  .resume .skills { break-inside: avoid; }
+}

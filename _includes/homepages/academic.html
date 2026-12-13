@@ -3,68 +3,166 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Wohim Lee 的个人主页，聚焦多模态智能体与应用 AI 系统。">
+    <meta name="description" content="李和谦，AI 架构师。负责 Wigain Flow 智能眼镜的 NEXA 智能体架构与核心研发。">
     <meta name="theme-color" content="#f7f8f5">
-    <title>Wohim Lee — 大模型架构师</title>
+    <title>Wohim Lee — AI 架构师</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="paper.css">
     <style>
       {% include homepages/academic.css %}
     </style>
     <script src="i18n.js" defer></script>
     <script src="app.js" defer></script>
   </head>
-  <body class="academic academic--{{ include.variant }}" data-page="academic">
+  <body class="paper academic academic--{{ include.variant }}" data-page="academic">
     <a class="skip-link" href="#main" data-i18n="skip.main">跳到主要内容</a>
     <header class="site-header">
       <a class="wordmark" href="index.html" data-i18n="academic.name">李和谦</a>
-      <nav aria-label="首页" data-i18n-aria="nav.home">
+      <nav>
         <a href="#work" data-i18n="nav.work">项目</a>
-        <a href="#about" data-i18n="nav.about">关于</a>
+        <a href="#experience" data-i18n="nav.experience">经历</a>
+        <a href="resume.html" data-i18n="academic.resume">简历</a>
         <a href="https://github.com/WohimLee">GitHub <span aria-hidden="true">↗</span></a>
         <a href="https://space.bilibili.com/361152557"><span data-i18n="academic.bilibili">B 站</span> <span aria-hidden="true">↗</span></a>
-        <button class="lang-toggle" type="button" data-lang-toggle hidden aria-pressed="false">
-          <span data-lang-zh>中</span><span aria-hidden="true">/</span><span data-lang-en>EN</span>
-        </button>
       </nav>
+      <button class="lang-toggle" type="button" data-lang-toggle hidden aria-pressed="false">
+        <span data-lang-zh>中</span><span aria-hidden="true">/</span><span data-lang-en>EN</span>
+      </button>
     </header>
 
     <main id="main">
-      <section class="hero" aria-labelledby="intro-title">
+      <section class="hero" id="about" aria-labelledby="intro-title">
         <div class="identity">
           <h1 id="intro-title" lang="en">Wohim Lee</h1>
-          <p class="role" data-i18n="academic.role">大模型架构师</p>
+          <p class="role"><span data-i18n="academic.role">AI 架构师</span></p>
         </div>
-        <div class="bio" id="about">
-          <p class="intro" data-i18n="academic.intro">我做多模态智能体与应用 AI 系统，关注它们如何进入真实工作流，以及如何评估实际表现。</p>
-          <p class="education"><span lang="en">University of Sussex</span> · <span data-i18n="academic.degree">机器人与自主系统硕士</span></p>
+        <div class="bio">
+          <p class="intro" data-i18n="academic.intro">我负责 Wigain Flow 智能眼镜上 NEXA 的架构设计与核心研发，也在探索团队如何与编程智能体协作。</p>
+          <p data-i18n="academic.background">过去九年，我从计算机视觉和语音交互做起，逐步转向企业大模型应用和多模态智能体。</p>
+          <p class="education">University of Sussex · <span data-i18n="academic.degree">机器人与自主系统硕士</span> · Distinction</p>
         </div>
       </section>
 
       <section class="work" id="work" aria-labelledby="work-title">
-        <h2 id="work-title" data-i18n="academic.work">项目经历</h2>
+        <h2 id="work-title" data-i18n="academic.work">精选项目</h2>
         <div class="projects">
           <details id="nexa" name="work"{% if include.variant == 'feature' %} open{% endif %}>
-            <summary><span class="project-name" lang="en">NEXA</span><span class="project-topic" data-i18n="academic.nexa.topic">实时多模态智能体</span></summary>
-            <p class="project-detail" data-i18n="academic.nexa.detail">面向日常生活与工作的跨端智能体，覆盖眼镜语音控制电脑与手机端对话。</p>
+            <summary>
+              <span class="project-name" lang="en">NEXA</span>
+              <span class="project-topic" data-i18n="project.nexa.topic">跨端实时多模态智能体</span>
+            </summary>
+            <div class="project-body">
+              <div class="project-copy">
+                <p data-i18n="academic.nexa.intro">戴着 Wigain Flow 眼镜说出任务，在手机上补充要求，最后在电脑上查看结果。任务执行期间，你还可以继续和眼镜对话。</p>
+                <p data-i18n="academic.nexa.detail">我把实时对话与后台任务分开处理。用户插话时，眼镜停止播报，后台任务仍可继续执行。</p>
+                <p class="note" data-i18n="academic.launch">Wigain Flow 于 2026 年 9 月在第五届全球数字贸易博览会发布。</p>
+                <div class="references">
+                  <a href="resume.html#nexa"><span data-i18n="academic.details">项目详情</span> <span aria-hidden="true">→</span></a>
+                  <a href="https://www.qiuguojihua.com/wigainFlow"><span data-i18n="academic.product">产品官网</span> <span aria-hidden="true">↗</span></a>
+                  <a href="https://mp.weixin.qq.com/s?__biz=Mzg5Njg1Mzc2OQ==&amp;mid=2247494662&amp;idx=1&amp;sn=e2de1133747db8b8a5dd94cc1dacdf72&amp;chksm=c1fd57b549395b0b036951de40e9ffbecbc03833f4ba2966904716e659dfcf86c9eaef651a46#rd"><span data-i18n="academic.release">发布报道</span> <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <div class="architecture">
+                {% include homepages/nexa.svg %}
+              </div>
+            </div>
+          </details>
+          <details id="engineering" name="work">
+            <summary>
+              <span class="project-name" lang="en">AI-Native Engineering</span>
+              <span class="project-topic" data-i18n="project.engineering.topic">研发流程与团队协作</span>
+            </summary>
+            <div class="project-body">
+              <div class="project-copy">
+                <p data-i18n="academic.engineering.intro">团队和编程智能体并行开发时，接口一旦变更，哪些测试结果仍然有效？</p>
+                <p data-i18n="academic.engineering.detail">我把需求、接口版本和测试记录关联起来。代码或配置变更后，工具会标出失效的验证记录，团队据此决定哪些测试需要重跑。</p>
+                <div class="references">
+                  <a href="resume.html#engineering"><span data-i18n="academic.details">项目详情</span> <span aria-hidden="true">→</span></a>
+                  <a href="#experience" data-i18n="profile.experience">工作经历</a>
+                </div>
+              </div>
+              <dl class="metrics">
+                <div><dt data-i18n="academic.stages">研发阶段</dt><dd>7</dd></div>
+                <div><dt data-i18n="academic.skills">可复用技能</dt><dd>14</dd></div>
+                <div><dt data-i18n="academic.paths">执行路径</dt><dd>3</dd></div>
+                <div><dt data-i18n="academic.levels">风险等级</dt><dd>4</dd></div>
+              </dl>
+            </div>
           </details>
           <details id="deepvogue" name="work">
-            <summary><span class="project-name" lang="en">DeepVogue</span><span class="project-topic" data-i18n="academic.deepvogue.topic">服装数据与模型评测</span></summary>
-            <p class="project-detail" data-i18n="academic.deepvogue.detail">参与服饰辅助设计系统的数据集建设、分类器训练与设计师盲评。</p>
+            <summary>
+              <span class="project-name" lang="en">DeepVogue</span>
+              <span class="project-topic" data-i18n="project.deepvogue.topic">AI 服饰辅助设计</span>
+            </summary>
+            <div class="project-body">
+              <div class="project-copy">
+                <p data-i18n="academic.deepvogue.intro">设计师从参考图和主题出发，筛选生成的时装画，再修改、打样。我负责图像数据、服装属性识别和生成效果评测。</p>
+                <p data-i18n="academic.deepvogue.detail">我发现同款服装的不同角度照片同时出现在训练集和验证集里。按款式重新划分后，我们可以用未见过的款式检验模型。</p>
+                <div class="references">
+                  <a href="resume.html#deepvogue"><span data-i18n="academic.details">项目详情</span> <span aria-hidden="true">→</span></a>
+                  <a href="https://deepblueai.com/api/About/index?id=12"><span data-i18n="academic.press">获奖记录</span> <span aria-hidden="true">↗</span></a>
+                  <a href="https://developer.cloud.tencent.com/article/1429106"><span data-i18n="academic.process">设计流程</span> <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <div class="distinction">
+                <p data-i18n="academic.award">2019 年中国国际服装设计创新大赛</p>
+                <p data-i18n="academic.prize">团队亚军 · 最受大众欢迎奖</p>
+              </div>
+            </div>
           </details>
-          <details id="ai-b2b" name="work">
-            <summary><span class="project-name" lang="en">AI-B2B</span><span class="project-topic" data-i18n="academic.ai-b2b.topic">跨境电商多智能体</span></summary>
-            <p class="project-detail" data-i18n="academic.ai-b2b.detail">面向跨境电商的数字业务员，应用于客户沟通、商品检索与推荐。</p>
-          </details>
+        </div>
+      </section>
+
+      <section class="history" id="experience">
+        <h2 data-i18n="profile.experience">工作经历</h2>
+        <article class="entry" id="qiuguo">
+          <div class="period"><span data-i18n="job.qiuguo.dates">2026.03 — 至今</span></div>
+          <div>
+            <h3><span data-i18n="job.qiuguo.company">秋果计划</span> <span data-i18n="job.qiuguo.role">AI 架构师 · NEXA 项目负责人</span></h3>
+            <p data-i18n="job.qiuguo.intro">组建研发团队，负责 NEXA 架构与核心研发，协调软硬件团队推进跨端联调。</p>
+          </div>
+        </article>
+        <article class="entry" id="ai-b2b">
+          <div class="period"><span data-i18n="job.onehot.dates">2023.09 — 2026.03</span></div>
+          <div>
+            <h3><span data-i18n="job.onehot.company">独热编码</span> <span data-i18n="job.onehot.role">算法总监 · 创始团队核心成员</span></h3>
+            <p data-i18n="job.onehot.intro">负责企业大模型方案设计与交付。面向跨境电商的 AI-B2B 项目覆盖客户沟通、商品检索与推荐。</p>
+          </div>
+        </article>
+        <article class="entry" id="deepblue">
+          <div class="period"><span data-i18n="job.deepblue.dates">2017.06 — 2023.08</span></div>
+          <div>
+            <h3><span data-i18n="job.deepblue.company">深兰科技</span> <span data-i18n="job.deepblue.role">算法工程师</span></h3>
+            <p data-i18n="job.deepblue.intro">在深兰科学院负责 DeepVogue 的图像数据、属性识别和生成效果评测，参与智能公交与康养机器人的语音交互研发。</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="schools">
+        <h2 data-i18n="profile.education">教育经历</h2>
+        <div class="entry">
+          <div class="period">2023.09 — 2025.02</div>
+          <div>
+            <h3 lang="en">University of Sussex</h3>
+            <p data-i18n="profile.masters">机器人与自主系统硕士 · Distinction</p>
+          </div>
+        </div>
+        <div class="entry">
+          <div class="period">2013.09 — 2017.06</div>
+          <div>
+            <h3 data-i18n="profile.university">上海工程技术大学</h3>
+            <p data-i18n="profile.bachelors">服装设计与工程 · 工学学士</p>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <span lang="en">Wohim Lee</span>
+      <a href="mailto:wohimlee@gmail.com">wohimlee@gmail.com</a>
       <div class="footer-links">
-        <a href="resume.html" data-i18n="academic.resume">简历</a>
         <a href="https://github.com/WohimLee">GitHub <span aria-hidden="true">↗</span></a>
         <a href="https://space.bilibili.com/361152557"><span data-i18n="academic.bilibili">B 站</span> <span aria-hidden="true">↗</span></a>
+        <a href="resume.html" data-i18n="academic.resume">简历</a>
       </div>
     </footer>
   </body>

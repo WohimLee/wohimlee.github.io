@@ -1,6 +1,6 @@
 # wohimlee.github.io
 
-A bilingual personal site with three homepage designs and a shared resume.
+A bilingual personal site with three homepage designs and a contact section for resume requests.
 
 ## Select the homepage
 
@@ -30,15 +30,15 @@ Open `http://localhost:4000`. Restart Jekyll after changing `_config.yml`.
 - `_includes/homepages/black.html` — original homepage
 - `_includes/homepages/academic.html` and `academic.css` in the same folder — shared markup and styles for both academic designs
 - `_includes/homepages/nexa.svg` — inline diagram for the NEXA project
-- `paper.css` — typography, navigation, work history, and education shared by the academic homepages and resume
-- `resume.html` and `resume.css` — bilingual resume and A4 print layout
+- `paper.css` — typography, navigation, work history, and education shared by the academic homepages
+- `resume.html` — redirects older resume links to the homepage contact section
 - `styles.css` — original black homepage and 404 page
 - `i18n.js` — all Chinese and English interface copy
 - `app.js` — language state, motion preference, project links, and signal canvas
 - `favicon.svg` — the local `W/` browser mark
 - `404.html` — not-found page
 
-Keep matching translations in the `zh` and `en` dictionaries in `i18n.js`, and update the corresponding HTML and SVG defaults for visitors without JavaScript. Keep the project IDs in the academic homepage and resume aligned so the detail links work. The black homepage defaults to English. The academic homepages and resume default to Chinese. All versions use the browser's saved language preference when available.
+Keep matching translations in the `zh` and `en` dictionaries in `i18n.js`, and update the corresponding HTML and SVG defaults for visitors without JavaScript. The black homepage defaults to English. The academic homepages default to Chinese. All versions use the browser's saved language preference when available.
 
 ## Publish updates
 

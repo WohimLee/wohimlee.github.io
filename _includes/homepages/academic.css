@@ -31,13 +31,7 @@
 .academic .project-body { padding-bottom: 26px; }
 .academic .project-copy p + p { margin-top: 12px; }
 .academic .note { font-size: 13px; color: var(--muted); }
-.academic .architecture { --wire: #78998a; width: min(100%, 396px); justify-self: center; }
-.academic .architecture svg { display: block; width: 100%; }
-.academic .metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; text-align: center; }
-.academic .metrics div { display: flex; flex-direction: column-reverse; }
-.academic .metrics dt, .academic .distinction { font-size: 14px; color: var(--muted); }
-.academic .metrics dd { font: 400 38px/1.2 var(--display); color: var(--accent); }
-.academic .distinction { text-align: center; }
+.academic .distinction { font-size: 14px; color: var(--muted); text-align: center; }
 .academic .distinction p + p { font-size: 20px; margin-top: 4px; color: var(--accent); }
 
 .resources {

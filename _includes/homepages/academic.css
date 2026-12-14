@@ -28,7 +28,7 @@
 }
 .academic summary:hover .project-name, .academic details[open] .project-name { color: var(--accent); }
 .academic .project-topic { color: var(--muted); }
-.academic .project-body { padding-block: 0 32px; }
+.academic .project-body { padding-bottom: 26px; }
 .academic .project-copy p + p { margin-top: 12px; }
 .academic .note { font-size: 13px; color: var(--muted); }
 .academic .architecture { --wire: #78998a; width: min(100%, 396px); justify-self: center; }
@@ -39,6 +39,50 @@
 .academic .metrics dd { font: 400 38px/1.2 var(--display); color: var(--accent); }
 .academic .distinction { text-align: center; }
 .academic .distinction p + p { font-size: 20px; margin-top: 4px; color: var(--accent); }
+
+.resources {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  padding-bottom: 32px;
+}
+.resource {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-content: start;
+  align-items: start;
+  gap: 13px 8px;
+}
+.resource:only-child {
+  grid-column: 1 / -1;
+  grid-template-columns: 148px 1fr auto;
+  align-items: center;
+  max-width: 485px;
+  gap: 18px;
+}
+.cover { grid-column: 1 / -1; aspect-ratio: 1.85; overflow: hidden; background: #e9ebe7; }
+.resource:only-child .cover { grid-column: auto; }
+.cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.cover-product { background: linear-gradient(115deg, #eeede9, #dcdad5); }
+.cover-product img { object-fit: contain; padding: 4% 8%; filter: drop-shadow(4px 9px 6px #372c202d); }
+.cover-launch img { object-position: 50% 15%; }
+.cover-runway img { object-position: 40% 78%; }
+.cover-awards img { object-position: 50% 72%; }
+.resource-source { display: block; margin-bottom: 3px; font-size: 12px; line-height: 1.5; color: var(--muted); }
+.resource-title { display: block; font-size: 16px; font-weight: 550; line-height: 1.45; text-wrap: pretty; }
+.resource-arrow { font-size: 18px; line-height: 1.2; color: var(--accent); }
+.academic a.resource:hover { text-decoration: none; color: var(--accent); }
+.resource:is(:hover, :focus-visible) .resource-title { text-decoration: underline; text-underline-offset: .22em; }
+@media (prefers-reduced-motion: no-preference) {
+  .cover img { transition: transform .35s ease; }
+  .resource:is(:hover, :focus-visible) img { transform: scale(1.045); }
+}
+
+/* Keep the two full-length looks visible at the same height as the runway photos. */
+#deepvogue .resources { grid-template-columns: 1.76fr 1.4fr 1.76fr; padding-bottom: 18px; }
+#deepvogue .cover { aspect-ratio: 1.76; }
+#deepvogue .cover-collection { aspect-ratio: 1.4; }
+.credits { padding-bottom: 25px; font-size: 12px; color: var(--muted); }
 
 .academic--masthead { --display: Baskerville, "Times New Roman", serif; }
 .academic--masthead .hero { display: block; text-align: center; }
@@ -51,6 +95,11 @@
 .academic--masthead .project-topic { grid-column: 1; }
 .academic--masthead summary::after { grid-column: 2; grid-row: 1 / 3; }
 
+@media (min-width: 921px) {
+  .academic--masthead .resources, .academic--masthead #deepvogue .resources { grid-template-columns: 1fr; }
+  .academic--masthead .resource:only-child { grid-template-columns: 1fr auto; }
+  .academic--masthead .resource:only-child .cover { grid-column: 1 / -1; }
+}
 @media (max-width: 920px) {
   .academic--masthead .projects { display: block; }
   .academic--masthead .project-body { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -60,10 +109,23 @@
   .academic .hero { padding-block: 35px; }
   .academic h1 { font-size: clamp(50px, 15.5vw, 84px); }
   .academic .intro { font-size: 16px; }
-  .academic .project-body { padding-block: 0 26px; gap: 28px; }
+  .academic .project-body { gap: 28px; }
   .academic summary { grid-template-columns: 1fr 18px; padding-block: 18px; gap: 4px 10px; }
   .academic .project-topic { grid-column: 1; font-size: 14px; }
   .academic summary::after { grid-column: 2; grid-row: 1 / 3; }
+  .resources, #deepvogue .resources { grid-template-columns: 1fr; gap: 15px; }
+  .resources { padding-bottom: 25px; }
+  .resource, .resource:only-child {
+    grid-template-columns: clamp(96px, 30vw, 144px) 1fr 15px;
+    align-items: center;
+    gap: 12px;
+  }
+  .cover { grid-column: auto; aspect-ratio: 1.52; }
+  #deepvogue .cover { aspect-ratio: 1.4; }
+  .cover-collection img { object-position: center top; }
+  .resource-title { font-size: 14px; }
+  .resource-source { font-size: 11.5px; }
+  .resource-arrow { font-size: 16px; }
 }
 
 .academic .contact {

@@ -17,7 +17,7 @@ window.SITE_I18N = {
     'resource.credits': '走秀及颁奖照片来自《香港商报》，成衣照片由深兰科技提供，刊载于 TechNode。',
     'academic.award': '2019 年中国国际服装设计创新大赛',
     'academic.background': '过去九年，我从计算机视觉和语音交互做起，逐步转向企业大模型应用和多模态智能体。',
-    'academic.bilibili': 'B 站',
+    'academic.bilibili': 'Bilibili主页',
     'academic.deepvogue.detail': '我发现同款服装的不同角度照片同时出现在训练集和验证集里。按款式重新划分后，我们可以用未见过的款式检验模型。',
     'academic.deepvogue.intro': '设计师从参考图和主题出发，筛选生成的时装画，再修改、打样。我负责图像数据、服装属性识别和生成效果评测。',
     'academic.degree': '机器人与自主系统硕士',

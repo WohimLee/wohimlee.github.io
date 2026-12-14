@@ -54,7 +54,7 @@ window.SITE_I18N = {
     'profile.bachelors': '服装设计与工程 · 工学学士',
     'profile.education': '教育经历',
     'profile.experience': '工作经历',
-    'profile.masters': '机器人与自动化系统·硕士·Distinction',
+    'profile.masters': '机器人与自动化系统 · 硕士 · Distinction',
     'profile.university': '上海工程技术大学',
     'project.deepvogue.topic': 'AI 服饰辅助设计',
     'project.engineering.topic': '研发流程与团队协作',

@@ -1,0 +1,12 @@
+<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <path fill="#eae6de" d="M0 0h640v360H0z"/>
+  <g stroke-width="5" stroke-linejoin="round" stroke="#b98950">
+    <path id="parcel" d="M0 0l65-32 65 32v76l-65 32-65-32zM0 0l65 32 65-32M65 32v76M32-16l66 32v27" transform="translate(61 146)"/>
+    <use href="#parcel" x="360"/>
+    <use href="#parcel" x="180" stroke="#436957" fill="#faf9f3"/>
+    <g stroke="#365347">
+      <circle cx="306" cy="184" r="119"/>
+      <path d="M391 268l75 75" stroke-width="14"/>
+    </g>
+  </g>
+</svg>

@@ -8,7 +8,7 @@
 .academic .intro { font-size: 17px; font-weight: 500; line-height: 1.65; }
 .academic .bio p + p { margin-top: 10px; color: var(--muted); }
 .academic .education { font-size: 13px; }
-.academic .projects { margin-top: 8px; }
+.academic .work-heading { display: flex; justify-content: space-between; align-items: center; margin-block: -10px -2px; }
 .academic details { min-width: 0; border-bottom: 1px solid var(--line); }
 .academic summary {
   display: grid;

@@ -17,19 +17,7 @@
   </head>
   <body class="paper academic academic--{{ include.variant }}" data-page="academic">
     <a class="skip-link" href="#main" data-i18n="skip.main">跳到主要内容</a>
-    <header class="site-header">
-      <a class="wordmark" href="index.html" data-i18n="academic.name">李和谦</a>
-      <nav>
-        <a href="#work" data-i18n="nav.work">项目</a>
-        <a href="#experience" data-i18n="nav.experience">经历</a>
-        <a href="#contact" data-i18n="nav.contact">联系</a>
-        <a href="https://github.com/WohimLee">GitHub <span aria-hidden="true">↗</span></a>
-        <a href="https://space.bilibili.com/361152557"><span data-i18n="academic.bilibili">Bilibili主页</span> <span aria-hidden="true">↗</span></a>
-      </nav>
-      <button class="lang-toggle" type="button" data-lang-toggle hidden aria-pressed="false">
-        <span data-lang-zh>中</span><span aria-hidden="true">/</span><span data-lang-en>EN</span>
-      </button>
-    </header>
+    {% include paper-header.html %}
 
     <main id="main">
       <section class="hero" id="about" aria-labelledby="intro-title">
@@ -45,7 +33,10 @@
       </section>
 
       <section class="work" id="work" aria-labelledby="work-title">
-        <h2 id="work-title" data-i18n="academic.work">精选项目</h2>
+        <div class="work-heading">
+          <h2 id="work-title" data-i18n="academic.work">精选项目</h2>
+          <a class="paper-link" href="projects.html"><span data-i18n="academic.allProjects">查看全部项目</span> <span aria-hidden="true">→</span></a>
+        </div>
         <div class="projects">
           <details id="nexa" name="work"{% if include.variant == 'feature' %} open{% endif %}>
             <summary>
@@ -224,12 +215,6 @@
       </section>
     </main>
 
-    <footer class="site-footer">
-      <span lang="en">Wohim Lee</span>
-      <div class="footer-links">
-        <a href="https://github.com/WohimLee">GitHub <span aria-hidden="true">↗</span></a>
-        <a href="https://space.bilibili.com/361152557"><span data-i18n="academic.bilibili">Bilibili主页</span> <span aria-hidden="true">↗</span></a>
-      </div>
-    </footer>
+    {% include paper-footer.html %}
   </body>
 </html>

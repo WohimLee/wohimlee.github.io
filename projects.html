@@ -1,0 +1,105 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="description" content="李和谦在秋果计划、独热编码与深兰科技的项目记录，涵盖多模态智能体、企业应用、语音交互与计算机视觉。">
+    <meta name="theme-color" content="#f7f8f5">
+    <title>项目时间线 — 李和谦</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="paper.css">
+    <link rel="stylesheet" href="projects.css">
+    <script src="i18n.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body class="paper archive" data-page="projects">
+    <a class="skip-link" href="#main" data-i18n="skip.main">跳到主要内容</a>
+    {% include paper-header.html archive='true' %}
+
+    <main id="main">
+      <div class="timeline-heading">
+        <h1 data-i18n="timeline.title">项目时间线</h1>
+        <a class="paper-link" href="index.html"><span aria-hidden="true">←</span> <span data-i18n="nav.back">返回主页</span></a>
+      </div>
+
+      <div class="timeline">
+        <section aria-labelledby="qiuguo">
+          <h2 id="qiuguo">
+            <span data-i18n="job.qiuguo.dates">2026.03 — 至今</span>
+            <span data-i18n="job.qiuguo.company">秋果计划</span>
+          </h2>
+          <div>
+            <article id="nexa">
+              <div>
+                <h3 lang="en">NEXA</h3>
+                <p data-i18n="timeline.nexa">我负责 NEXA 的架构设计与核心研发，让用户能在眼镜上发起任务，在手机上修改要求，在电脑上查看结果。Wigain Flow 眼镜于 2026 年 9 月发布。</p>
+                <a class="paper-link" href="index.html#nexa"><span data-i18n="timeline.nexa.link">查看架构与发布资料</span> <span aria-hidden="true">→</span></a>
+              </div>
+              <img src="assets/projects/wigain-flow.png" alt="">
+            </article>
+            <article id="engineering">
+              <div>
+                <h3 lang="en">AI-Native Engineering</h3>
+                <p data-i18n="timeline.engineering">团队和编程智能体同时修改代码时，我把需求、接口版本和测试记录关联起来。接口一变，团队就能看出哪些测试需要重跑。</p>
+                <a class="paper-link" href="index.html#engineering"><span data-i18n="timeline.engineering.link">查看研发流程</span> <span aria-hidden="true">→</span></a>
+              </div>
+              <img src="assets/projects/engineering.svg" alt="">
+            </article>
+          </div>
+        </section>
+        <section aria-labelledby="onehot">
+          <h2 id="onehot">
+            <span data-i18n="job.onehot.dates">2023.09 — 2026.03</span>
+            <span data-i18n="job.onehot.company">独热编码</span>
+          </h2>
+          <div>
+            <article id="b2b">
+              <div>
+                <h3 lang="en">AI-B2B</h3>
+                <p data-i18n="timeline.b2b">买家发来一张照片询价，销售该从相似款里推荐哪一款？我负责跨境电商项目的算法交付，和产品、工程团队一起把商品检索与推荐接入客户沟通流程。</p>
+              </div>
+              <img src="assets/projects/search.svg" alt="">
+            </article>
+          </div>
+        </section>
+        <section aria-labelledby="deepblue">
+          <h2 id="deepblue">
+            <span data-i18n="job.deepblue.dates">2017.06 — 2023.08</span>
+            <span data-i18n="job.deepblue.company">深兰科技</span>
+          </h2>
+          <div>
+            <article id="vila">
+              <div>
+                <h3 data-i18n="timeline.vila.title">维拉康养机器人</h3>
+                <p data-i18n="timeline.vila">用户问完能不能和家人视频，又问“第一次怎么设置？”我用这类对话微调模型，逐轮核对机器人能否听懂追问，按手册给出正确的操作步骤。</p>
+              </div>
+              <img src="assets/projects/dialogue.svg" alt="">
+            </article>
+            <article id="panda">
+              <div>
+                <h3 data-i18n="timeline.panda.title">熊猫智能公交</h3>
+                <p data-i18n="timeline.panda">我微调中文 BERT，从乘客的提问里识别查询意图和站名。遇到答错路线的情况，我会对照人工转写和语音识别结果，找出系统是听错了站名，还是判断错了方向。</p>
+              </div>
+              <img src="assets/projects/route.svg" alt="">
+            </article>
+            <article id="deepvogue">
+              <div>
+                <h3 lang="en">DeepVogue</h3>
+                <p data-i18n="timeline.deepvogue">我训练模型识别服装的品类、领型、颜色等属性，并组织设计师盲评生成的时装画。团队在 2019 年中国国际服装设计创新大赛中获得亚军和最受大众欢迎奖。</p>
+                <a class="paper-link" href="index.html#deepvogue"><span data-i18n="timeline.deepvogue.link">查看参赛作品与报道</span> <span aria-hidden="true">→</span></a>
+              </div>
+              <img src="assets/projects/deepvogue-runway.jpg" alt="">
+            </article>
+          </div>
+        </section>
+      </div>
+      <p class="photo-credit" data-i18n="timeline.credit">DeepVogue 走秀照片来自《香港商报》。</p>
+    </main>
+
+    {% include paper-footer.html %}
+  </body>
+</html>

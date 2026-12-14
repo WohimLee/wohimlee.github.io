@@ -98,10 +98,22 @@
   .paper .site-footer { font-size: 13px; }
 }
 @media screen and (max-width: 600px) {
-  .academic .site-header { flex-wrap: wrap; padding-top: 4px; }
-  .academic .site-header nav { order: 1; flex: 1 0 100%; justify-content: space-between; gap: 0 6px; }
+  .paper .site-header { flex-wrap: wrap; padding-top: 4px; }
+  .paper .site-header nav { order: 1; flex: 1 0 100%; justify-content: space-between; gap: 0 6px; }
 }
 @media screen and (max-width: 360px) {
   .paper { --page-gutter: 16px; }
   .paper .site-header nav { font-size: 12px; }
 }
+
+.paper nav [aria-current="page"] { color: var(--accent); text-decoration: underline; text-underline-offset: .4em; }
+.paper .paper-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 500;
+}
+.paper-link [aria-hidden] { font: 18px/1 Arial, sans-serif; }

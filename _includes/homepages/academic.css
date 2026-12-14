@@ -6,6 +6,7 @@
 }
 .academic .hero { padding-block: clamp(42px, 5vw, 64px); }
 .academic .intro { font-size: 17px; font-weight: 500; line-height: 1.65; }
+.academic .bio p:not(.education) { text-wrap: balance; }
 .academic .bio p + p { margin-top: 10px; color: var(--muted); }
 .academic .education { font-size: 13px; }
 .academic .work-heading { display: flex; justify-content: space-between; align-items: center; margin-block: -10px -2px; }

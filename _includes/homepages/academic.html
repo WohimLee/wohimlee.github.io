@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="format-detection" content="telephone=no">
-    <meta name="description" content="李和谦，大模型架构师。2017 年开始从事人工智能研发，专注于模型训练与优化、智能系统架构设计和技术团队建设。">
+    <meta name="description" content="李和谦，大模型架构师。负责 Wigain Flow 智能眼镜的 NEXA 智能体架构与核心研发。">
     <meta name="theme-color" content="#f7f8f5">
     <title>Wohim Lee — 大模型架构师</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -26,9 +26,9 @@
           <p class="role"><span data-i18n="academic.role">大模型架构师</span></p>
         </div>
         <div class="bio">
-          <p class="intro" data-i18n="academic.intro">2017 年开始从事人工智能研发。从早期的计算机视觉、自然语言处理，到今天的大语言模型与多模态智能体，我一直在探索机器如何感知世界、理解人，以及自主完成任务。</p>
-          <p data-i18n="academic.background">我的专长是模型训练与优化、智能系统架构设计和技术团队建设。目前主要研究第一视角多模态智能与空间感知，关注 AI 如何通过智能眼镜和机器人与真实世界交互。</p>
-          <p class="education">University of Sussex · <span data-i18n="profile.masters">机器人与自主系统 · 硕士 · Distinction</span></p>
+          <p class="intro" data-i18n="academic.intro">我负责 Wigain Flow 智能眼镜上 NEXA 的架构设计与核心研发，也在探索团队如何与编程智能体协作。</p>
+          <p data-i18n="academic.background">过去九年，我从计算机视觉和语音交互做起，逐步转向企业大模型应用和多模态智能体。</p>
+          <p class="education">University of Sussex · <span data-i18n="profile.masters">机器人与自动化系统 · 硕士 · Distinction</span></p>
         </div>
       </section>
 
@@ -45,8 +45,8 @@
             </summary>
             <div class="project-body">
               <div class="project-copy">
-                <p data-i18n="academic.nexa.intro">NEXA 是面向 Wigain Flow 智能眼镜的实时多模态智能体。它结合第一视角画面、语音和设备状态理解用户意图，支持在眼镜、手机和电脑之间接续任务。</p>
-                <p data-i18n="academic.nexa.detail">我负责 NEXA 的架构设计与核心研发。为避免长任务阻塞实时对话，我将两者分开处理。Reflex 响应语音交互与打断，Cortex 规划并执行长任务，Gateway 负责跨设备通信与任务路由。</p>
+                <p data-i18n="academic.nexa.intro">戴着 Wigain Flow 眼镜说出任务，在手机上补充要求，最后在电脑上查看结果。任务执行期间，你还可以继续和眼镜对话。</p>
+                <p data-i18n="academic.nexa.detail">我把实时对话与后台任务分开处理。用户插话时，眼镜停止播报，后台任务仍可继续执行。</p>
                 <p class="note" data-i18n="academic.launch">Wigain Flow 于 2026 年 9 月在第五届全球数字贸易博览会发布。</p>
               </div>
               <div class="architecture">
@@ -80,30 +80,43 @@
               </a>
             </div>
           </details>
-          <details id="gr1" name="work">
+          <details id="engineering" name="work">
             <summary>
-              <span class="project-name" lang="en">GR-1 E2E Perception</span>
-              <span class="project-topic" data-i18n="project.gr1.topic">人形机器人端到端视觉感知与空间智能</span>
+              <span class="project-name" lang="en">AI-Native Engineering</span>
+              <span class="project-topic" data-i18n="project.engineering.topic">研发流程与团队协作</span>
             </summary>
             <div class="project-body">
               <div class="project-copy">
-                <p data-i18n="academic.gr1.intro">GR-1 的端到端视觉感知方案从多路相机图像预测机器人周围的三维占用状态。模型将不同视角的图像特征投影到统一的鸟瞰视角（BEV），再融合连续多帧的观测。</p>
-                <p data-i18n="academic.gr1.detail">时序融合的难点在于区分机身运动与物体运动。方案先根据机身位姿对齐历史特征，再结合当前观测更新动态目标的位置，减少运动物体在占用网格中的重影。</p>
+                <p data-i18n="academic.engineering.intro">团队和编程智能体并行开发时，接口一旦变更，哪些测试结果仍然有效？</p>
+                <p data-i18n="academic.engineering.detail">我把需求、接口版本和测试记录关联起来。代码或配置变更后，工具会标出失效的验证记录，团队据此决定哪些测试需要重跑。</p>
               </div>
-              <div class="architecture">
-                {% include homepages/gr1.svg %}
-              </div>
+              <dl class="metrics">
+                <div><dt data-i18n="academic.stages">研发阶段</dt><dd>7</dd></div>
+                <div><dt data-i18n="academic.skills">可复用技能</dt><dd>14</dd></div>
+                <div><dt data-i18n="academic.paths">执行路径</dt><dd>3</dd></div>
+                <div><dt data-i18n="academic.levels">风险等级</dt><dd>4</dd></div>
+              </dl>
+            </div>
+            <div class="resources">
+              <a class="resource" href="#experience">
+                <span class="cover cover-team"><img src="assets/projects/engineering.svg" alt="" loading="lazy"></span>
+                <span>
+                  <span class="resource-source" data-i18n="resource.team.source">站内 · 工作经历</span>
+                  <span class="resource-title" data-i18n="resource.team">在秋果计划组建研发团队</span>
+                </span>
+                <span class="resource-arrow" aria-hidden="true">↓</span>
+              </a>
             </div>
           </details>
           <details id="deepvogue" name="work">
             <summary>
               <span class="project-name" lang="en">DeepVogue</span>
-              <span class="project-topic" data-i18n="project.deepvogue.topic">生成式 AI 与服饰辅助设计</span>
+              <span class="project-topic" data-i18n="project.deepvogue.topic">AI 服饰辅助设计</span>
             </summary>
             <div class="project-body">
               <div class="project-copy">
-                <p data-i18n="academic.deepvogue.intro">2017 年，我加入深兰科学院 DeepVogue 项目组。团队用深度学习生成时装画，供设计师筛选、修改和打样。</p>
-                <p data-i18n="academic.deepvogue.detail">我与设计师共同定义服装属性，构建图像数据集，用 ResNet-50 训练多任务分类模型，并组织设计师盲评不同版本生成的时装画。</p>
+                <p data-i18n="academic.deepvogue.intro">设计师从参考图和主题出发，筛选生成的时装画，再修改、打样。我负责图像数据、服装属性识别和生成效果评测。</p>
+                <p data-i18n="academic.deepvogue.detail">我发现同款服装的不同角度照片同时出现在训练集和验证集里。按款式重新划分后，我们可以用未见过的款式检验模型。</p>
               </div>
               <div class="distinction">
                 <p data-i18n="academic.award">2019 年中国国际服装设计创新大赛</p>
@@ -146,22 +159,22 @@
         <article class="entry" id="qiuguo">
           <div class="period"><span data-i18n="job.qiuguo.dates">2026.03 — 至今</span></div>
           <div>
-            <h3 id="engineering"><span data-i18n="job.qiuguo.company">秋果计划</span> <span data-i18n="job.qiuguo.role">大模型架构师</span></h3>
-            <p data-i18n="job.qiuguo.intro">担任 NEXA 项目负责人，组建研发团队，协调智能体、操作系统和软硬件测试团队，联调眼镜、手机与电脑。</p>
+            <h3><span data-i18n="job.qiuguo.company">秋果计划</span> <span data-i18n="job.qiuguo.role">大模型架构师</span></h3>
+            <p data-i18n="job.qiuguo.intro">组建研发团队，负责 NEXA 架构与核心研发，协调软硬件团队推进跨端联调。</p>
           </div>
         </article>
         <article class="entry" id="ai-b2b">
           <div class="period"><span data-i18n="job.onehot.dates">2023.09 — 2026.03</span></div>
           <div>
             <h3><span data-i18n="job.onehot.company">独热编码</span> <span data-i18n="job.onehot.role">算法总监 · 创始团队核心成员</span></h3>
-            <p data-i18n="job.onehot.intro">负责企业大模型微调与检索增强生成（RAG），和客户、产品经理及工程师一起把知识问答和工具调用接入业务系统。</p>
+            <p data-i18n="job.onehot.intro">负责企业大模型方案设计与交付。面向跨境电商的 AI-B2B 项目覆盖客户沟通、商品检索与推荐。</p>
           </div>
         </article>
         <article class="entry" id="deepblue">
           <div class="period"><span data-i18n="job.deepblue.dates">2017.06 — 2023.08</span></div>
           <div>
             <h3><span data-i18n="job.deepblue.company">深兰科技</span> <span data-i18n="job.deepblue.role">算法工程师</span></h3>
-            <p data-i18n="job.deepblue.intro">在深兰科学院训练服装属性分类器、评测生成图。转入算法中心后，负责公交站点查询和康养机器人问答中的语义理解模型训练与评测。</p>
+            <p data-i18n="job.deepblue.intro">在深兰科学院负责 DeepVogue 的图像数据、属性识别和生成效果评测，参与智能公交与康养机器人的语音交互研发。</p>
           </div>
         </article>
       </section>
@@ -172,7 +185,7 @@
           <div class="period">2023.09 — 2025.02</div>
           <div>
             <h3 lang="en">University of Sussex</h3>
-            <p data-i18n="profile.masters">机器人与自主系统 · 硕士 · Distinction</p>
+            <p data-i18n="profile.masters">机器人与自动化系统 · 硕士 · Distinction</p>
           </div>
         </div>
         <div class="entry">

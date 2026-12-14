@@ -73,7 +73,7 @@
 @media (max-width: 600px) {
   .timeline-heading { flex-wrap: wrap; gap: 4px 12px; padding-block: 26px; }
   .timeline article { display: block; }
-  .timeline img, .timeline .architecture { display: none; }
+  .timeline img { display: none; }
   .archive .photo-credit { display: none; }
   .timeline p { margin-top: 8px; }
 }

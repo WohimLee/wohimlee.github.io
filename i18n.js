@@ -2,9 +2,9 @@ window.SITE_I18N = {
   zh: {
     'nav.projects': '项目',
     'academic.allProjects': '查看全部项目',
-    'meta.projects.title': '项目时间线 — 李和谦',
+    'meta.projects.title': '项目经历 — 李和谦',
     'meta.projects.description': '李和谦在秋果计划、独热编码与深兰科技的项目记录，涵盖多模态智能体、企业应用、语音交互与计算机视觉。',
-    'timeline.title': '项目时间线',
+    'timeline.title': '项目经历',
     'timeline.nexa': '我负责 NEXA 的架构设计与核心研发，让用户能在眼镜上发起任务，在手机上修改要求，在电脑上查看结果。Wigain Flow 眼镜于 2026 年 9 月发布。',
     'timeline.nexa.link': '查看架构与发布资料',
     'timeline.engineering': '团队和编程智能体同时修改代码时，我把需求、接口版本和测试记录关联起来。接口一变，团队就能看出哪些测试需要重跑。',
@@ -166,9 +166,9 @@ window.SITE_I18N = {
   en: {
     'nav.projects': 'Projects',
     'academic.allProjects': 'View all projects',
-    'meta.projects.title': 'Project timeline — Wohim Lee',
+    'meta.projects.title': 'Project experience — Wohim Lee',
     'meta.projects.description': 'Projects by Wohim Lee at Qiuguo Jihua, OneHot and DeepBlue Technology, spanning multimodal agents, enterprise AI, voice interaction and computer vision.',
-    'timeline.title': 'Project timeline',
+    'timeline.title': 'Project experience',
     'timeline.nexa': 'I led the architecture and core development of NEXA for Wigain Flow, which launched in September 2026. You can start a task on the glasses, revise it on your phone and review the result on your computer.',
     'timeline.nexa.link': 'Architecture and launch',
     'timeline.engineering': 'I linked requirements, API versions and test results so engineers working alongside coding agents could see which tests to rerun when an API changed.',

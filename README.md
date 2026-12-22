@@ -10,7 +10,7 @@ Use `academic-feature` as the baseline for homepage design and development. Set 
 | --- | --- |
 | `black` | Original black homepage with a signal-field hero |
 | `academic-masthead` | Centered Baskerville masthead and three project columns |
-| `academic-feature` | Didot headline with the NEXA project open by default |
+| `academic-feature` | Didot headline with all featured projects open by default. Each project collapses independently. |
 
 To switch or roll back, edit the value, preview, and commit it to `main`. An absent or unrecognized value selects `black`. Jekyll keeps the homepage templates in `_includes/` and publishes the selected version as `/` and `/index.html`.
 

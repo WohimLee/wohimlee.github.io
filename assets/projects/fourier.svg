@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <title>GR-1 · Visual perception</title>
+  <path fill="#e1eae4" d="M0 0h640v360H0z"/>
+  <g stroke="#a9bdb1" stroke-width="2">
+    <path d="M0 235h640M0 279h640M0 340h640M0 318l211-115M144 360l120-157M326 360V203M502 360 388 203M640 315 440 203"/>
+  </g>
+  <path fill="#c6dace" d="M89 176 458 46v262L89 200Z"/>
+  <g stroke="#436957" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M104 173 474 40M104 201l370 112" stroke-dasharray="9 13" opacity=".65"/>
+    <path fill="#faf9f3" d="M39 296v-32q0-19 26-26l26-8v-30h44v30l29 8q23 7 23 26v32Z"/>
+    <rect x="61" y="109" width="108" height="108" rx="39" fill="#faf9f3"/>
+    <rect x="83" y="137" width="94" height="47" rx="21" fill="#365347"/>
+    <circle cx="110" cy="160" r="7" stroke="none" fill="#faf9f3"/>
+    <circle cx="153" cy="160" r="7" stroke="none" fill="#faf9f3"/>
+    <path d="M91 257h44"/>
+    <g stroke="#365347" stroke-width="10">
+      <circle cx="289" cy="128" r="14" fill="#365347"/>
+      <path d="m286 157-6 43-21 36m21-36 26 13 11 27m-64-55 14-23 19-5 18 22 18-1"/>
+    </g>
+    <path d="M250 89h-20v22m95-22h20v22m-95 150h-20v-22m95 22h20v-22" stroke="#b98950" stroke-width="7"/>
+    <path d="m389 202 33-10 26-34h68l30 35 28 6q8 2 8 11v23H384v-21Z" fill="#faf9f3"/>
+    <path d="M422 192h124m-63-33v33"/>
+    <circle cx="424" cy="233" r="18" fill="#e1eae4"/>
+    <circle cx="544" cy="233" r="18" fill="#e1eae4"/>
+    <path d="M393 132h-22v21m206-21h22v21M393 270h-22v-20m206 20h22v-20" stroke="#b98950" stroke-width="7"/>
+  </g>
+</svg>

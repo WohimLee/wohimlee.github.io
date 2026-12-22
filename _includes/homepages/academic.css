@@ -78,6 +78,10 @@
   .resource:is(:hover, :focus-visible) img { transform: scale(1.045); }
 }
 
+/* Keep the full six-camera frame and its credit visible at all widths. */
+#fourier .cover { aspect-ratio: 16 / 9; }
+#fourier .resource:first-child img { object-fit: contain; }
+
 /* Keep the two full-length looks visible at the same height as the runway photos. */
 #deepvogue .resources { grid-template-columns: 1.76fr 1.4fr 1.76fr; padding-bottom: 18px; }
 #deepvogue .cover { aspect-ratio: 1.76; }

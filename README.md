@@ -24,7 +24,11 @@ jekyll serve --destination /tmp/wohimlee-pages
 
 Open `http://localhost:4000`. Restart Jekyll after changing `_config.yml`.
 
-## Where to edit
+## Content source
+
+Use `Wohim-Resume/05_website_content/` for all site copy and media. See [the content rules](AGENTS.md) for source paths, approval and verification. Update the manuscripts first. This site keeps its own published copies, so editing a manuscript alone does not deploy a change. Check older variants against the approved manuscripts before switching.
+
+## Implementation files
 
 - `index.html` — selects the homepage template
 - `_includes/homepages/black.html` — original homepage
@@ -35,12 +39,12 @@ Open `http://localhost:4000`. Restart Jekyll after changing `_config.yml`.
 - `paper.css` — typography, navigation, work history, and education shared by the academic homepages
 - `resume.html` — redirects older resume links to the homepage contact section
 - `styles.css` — original black homepage and 404 page
-- `i18n.js` — all Chinese and English interface copy
+- `i18n.js` — published Chinese and English translations
 - `app.js` — language state, motion preference, project links, and signal canvas
 - `favicon.svg` — the local `W/` browser mark
 - `404.html` — not-found page
 
-Keep matching translations in the `zh` and `en` dictionaries in `i18n.js`, and update the corresponding HTML and SVG defaults for visitors without JavaScript. The black homepage defaults to English. The academic homepages default to Chinese. All versions use the browser's saved language preference when available.
+Mirror the approved translations in the `zh` and `en` dictionaries in `i18n.js`, and update the corresponding HTML and SVG defaults for visitors without JavaScript. The black homepage defaults to English. The academic homepages default to Chinese. All versions use the browser's saved language preference when available.
 
 ## Publish updates
 

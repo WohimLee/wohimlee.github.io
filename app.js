@@ -215,6 +215,11 @@
 
   function openHashTarget() {
     if (!location.hash) return;
+    // Keep old bookmarks working after moving this feature to the project archive.
+    if (location.hash === '#engineering' && document.body.dataset.page === 'academic') {
+      location.replace('projects.html#engineering');
+      return;
+    }
     const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (target instanceof HTMLDetailsElement) target.open = true;
   }

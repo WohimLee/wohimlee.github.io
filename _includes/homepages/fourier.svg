@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 396 206" role="img" aria-labelledby="fourier-title">
+  <title id="fourier-title" data-i18n="academic.fourier.diagram">六路相机的图像特征经鸟瞰视图投影和时序融合，用于三维占用预测与目标跟踪。</title>
+  <g fill="none" stroke="var(--wire)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M198 48v9H87v10m-5-5 5 5 5-5M172 92h50m-5-5 5 5-5 5M309 114v22H87v18m-5-5 5 5 5-5M309 136v18m-5-5 5 5 5-5"/>
+    <defs><g id="gr1-camera" stroke="currentColor">
+      <path d="M-13-6h6l2-4H5l2 4h6v15h-26Z"/>
+      <circle cy="1" r="5" stroke="var(--accent)"/>
+    </g></defs>
+    <use href="#gr1-camera" x="68" y="12"/><use href="#gr1-camera" x="120" y="12"/>
+    <use href="#gr1-camera" x="172" y="12"/><use href="#gr1-camera" x="224" y="12"/>
+    <use href="#gr1-camera" x="276" y="12"/><use href="#gr1-camera" x="328" y="12"/>
+    <g fill="#e2eae4" stroke="#a0b9ad">
+      <rect x="2" y="70" width="170" height="44" rx="9"/>
+      <rect x="224" y="70" width="170" height="44" rx="9"/>
+    </g>
+    <g fill="var(--paper)">
+      <rect x="2" y="158" width="170" height="44" rx="9"/>
+      <rect x="224" y="158" width="170" height="44" rx="9"/>
+    </g>
+  </g>
+  <g text-anchor="middle" fill="currentColor" font-size="16" font-weight="500">
+    <text x="198" y="42" data-i18n="academic.fourier.cameras">六路 RGB 相机</text>
+    <text x="87" y="98" data-i18n="academic.fourier.bev">鸟瞰视图投影</text>
+    <text x="309" y="98" data-i18n="academic.fourier.fusion">时序融合</text>
+    <text x="87" y="186" data-i18n="academic.fourier.occupancy">三维占用预测</text>
+    <text x="309" y="186" data-i18n="academic.fourier.tracking">目标跟踪</text>
+  </g>
+</svg>

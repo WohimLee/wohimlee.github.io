@@ -81,31 +81,29 @@
               </a>
             </div>
           </details>
-          <details id="engineering" {{ project_attributes }}>
+          <details id="fourier" {{ project_attributes }}>
             <summary>
-              <span class="project-name" lang="en">AI-Native Engineering</span>
-              <span class="project-topic" data-i18n="project.engineering.topic">研发流程与团队协作</span>
+              <span class="project-name" data-i18n="project.fourier.name">傅利叶 GR-1</span>
+              <span class="project-topic" data-i18n="project.fourier.topic">人形机器人环境感知</span>
             </summary>
             <div class="project-body">
               <div class="project-copy">
-                <p data-i18n="academic.engineering.intro">团队和编程智能体并行开发时，接口一旦变更，哪些测试结果仍然有效？</p>
-                <p data-i18n="academic.engineering.detail">我把需求、接口版本和测试记录关联起来。代码或配置变更后，工具会标出失效的验证记录，团队据此决定哪些测试需要重跑。</p>
+                <p data-i18n="academic.fourier.intro">GR-1 沿人行道行走时，如何从六路相机画面中判断障碍物的位置，持续跟踪行人和车辆？</p>
+                <p data-i18n="academic.fourier.detail">我带领独热编码团队为 GR-1 研发端到端视觉感知算法。我们将多路图像特征投影到统一的鸟瞰视图（BEV），再用 Transformer 融合连续多帧的信息，预测障碍物占据的三维空间，跟踪行人和车辆。</p>
+                <p class="note" data-i18n="academic.fourier.demo">2024 年 6 月，傅利叶在 GR-1 室外行走演示中展示了这套感知系统。</p>
               </div>
-              <dl class="metrics">
-                <div><dt data-i18n="academic.stages">研发阶段</dt><dd>7</dd></div>
-                <div><dt data-i18n="academic.skills">可复用技能</dt><dd>14</dd></div>
-                <div><dt data-i18n="academic.paths">执行路径</dt><dd>3</dd></div>
-                <div><dt data-i18n="academic.levels">风险等级</dt><dd>4</dd></div>
-              </dl>
+              <div class="architecture">
+                {% include homepages/fourier.svg %}
+              </div>
             </div>
             <div class="resources">
-              <a class="resource" href="#experience">
-                <span class="cover cover-team"><img src="assets/projects/engineering.svg" alt="" loading="lazy"></span>
+              <a class="resource" href="https://www.youtube.com/watch?v=qJ7ypt35Qls" target="_blank" rel="noopener noreferrer">
+                <span class="cover"><img src="assets/projects/fourier.svg" alt="" loading="lazy"></span>
                 <span>
-                  <span class="resource-source" data-i18n="resource.team.source">站内 · 工作经历</span>
-                  <span class="resource-title" data-i18n="resource.team">在秋果计划组建研发团队</span>
+                  <span class="resource-source" data-i18n="resource.fourier.source">傅利叶智能 · 官方演示</span>
+                  <span class="resource-title" data-i18n="resource.fourier">GR-1 室外行走演示</span>
                 </span>
-                <span class="resource-arrow" aria-hidden="true">↓</span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
               </a>
             </div>
           </details>

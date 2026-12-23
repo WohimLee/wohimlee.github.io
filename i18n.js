@@ -71,7 +71,7 @@ window.SITE_I18N = {
     'job.onehot.company': '独热编码',
     'job.onehot.dates': '2023.09 — 2026.03',
     'job.onehot.intro': '主导人形机器人端到端环境感知算法研发，涵盖多视角视觉感知、实时推理优化与机载部署。负责企业级大模型与多模态智能体的算法研发、模型微调及技术交付。',
-    'job.onehot.role': '算法总监 · 创始团队核心成员',
+    'job.onehot.role': '算法总监 · 创始团队',
     'job.qiuguo.company': '秋果计划',
     'job.qiuguo.dates': '2026.03 — 至今',
     'job.qiuguo.intro': '负责 AI 智能眼镜与跨端个人智能体的架构设计和核心研发，聚焦实时多模态交互、大模型推理加速、端侧部署与端云协同。组建研发团队，推动软硬件协同研发。',

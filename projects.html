@@ -35,18 +35,36 @@ layout: null
           <div>
             <article id="nexa">
               <div>
-                <h3 lang="en">NEXA</h3>
-                <p data-i18n="timeline.nexa">我负责 NEXA 的架构设计与核心研发，让用户能在眼镜上发起任务，在手机上修改要求，在电脑上查看结果。Wigain Flow 眼镜于 2026 年 9 月发布。</p>
+                <div class="project-heading">
+                  <h3 lang="en">Wigain NEXA</h3>
+                  <span data-i18n="timeline.nexa.topic">跨端实时多模态智能体</span>
+                </div>
+                <p data-i18n="timeline.nexa">面向 AI 智能眼镜的实时多模态智能体，融合第一视角视觉理解、流式语音交互与复杂任务执行。采用 Reflex 与 Cortex 双通路架构，通过多模态推理、动态任务路由与端云协同，实现实时交互与长程任务的并行处理。</p>
+                <ul class="project-tags" lang="en">
+                  <li>Multimodal LLM</li>
+                  <li>Agent Runtime</li>
+                  <li>Real-time Inference</li>
+                  <li>Edge-Cloud</li>
+                </ul>
                 <a class="paper-link" href="index.html#nexa"><span data-i18n="timeline.nexa.link">查看架构与发布资料</span> <span aria-hidden="true">→</span></a>
               </div>
-              <img src="assets/projects/wigain-flow.png" alt="">
+              <img src="assets/projects/wigain-wuzhen.webp" alt="">
             </article>
             <article id="engineering">
               <div>
-                <h3 lang="en">AI-Native Engineering</h3>
-                <p data-i18n="timeline.engineering">团队和编程智能体同时修改代码时，我把需求、接口版本和测试记录关联起来。接口一变，团队就能看出哪些测试需要重跑。</p>
+                <div class="project-heading">
+                  <h3 lang="en">AI-Native Engineering</h3>
+                  <span data-i18n="timeline.engineering.topic">智能体驱动的软件研发体系</span>
+                </div>
+                <p data-i18n="timeline.engineering">面向复杂软件系统的 AI-Native 研发体系，覆盖需求分析、架构设计、编码实施、测试验证与版本交付。结合 Spec 驱动开发、Context Engineering 与 Harness Engineering，构建多智能体协同研发及自动化验证流程。</p>
+                <ul class="project-tags" lang="en">
+                  <li>Coding Agent</li>
+                  <li>Multi-Agent</li>
+                  <li>Context Engineering</li>
+                  <li>Harness Engineering</li>
+                </ul>
               </div>
-              <img src="assets/projects/engineering.svg" alt="">
+              <img src="assets/projects/nexa-work.png" alt="">
             </article>
           </div>
         </section>
@@ -58,11 +76,20 @@ layout: null
           <div>
             <article id="fourier">
               <div>
-                <h3 data-i18n="timeline.fourier.title">傅利叶 · 人形机器人环境感知</h3>
-                <p data-i18n="timeline.fourier">我带领独热编码团队为傅利叶 GR-1 研发端到端视觉感知算法。2024 年 6 月，傅利叶公开演示了 GR-1 如何在行走时利用六路相机识别并跟踪行人和车辆。</p>
+                <div class="project-heading">
+                  <h3 lang="en" data-i18n="timeline.fourier.title">Fourier GR-X</h3>
+                  <span data-i18n="timeline.fourier.topic">人形机器人端到端感知</span>
+                </div>
+                <p data-i18n="timeline.fourier">面向人形机器人的端到端视觉感知与空间理解系统，融合多视角图像特征、鸟瞰视图（BEV）与 Transformer 时空建模技术，实现三维占用预测、动态目标检测与连续跟踪。感知方案于 2024 年在傅利叶 GR-1 室外行走演示中公开展示。</p>
+                <ul class="project-tags" lang="en">
+                  <li>Computer Vision</li>
+                  <li>BEV</li>
+                  <li>Transformer</li>
+                  <li>3D Occupancy</li>
+                </ul>
                 <a class="paper-link" href="https://www.youtube.com/watch?v=qJ7ypt35Qls" target="_blank" rel="noopener noreferrer"><span data-i18n="timeline.fourier.link">观看 GR-1 室外行走演示</span> <span aria-hidden="true">↗</span></a>
               </div>
-              <img src="assets/projects/fourier.svg" alt="">
+              <img src="assets/projects/gr1-outdoor.jpg" alt="">
             </article>
           </div>
         </section>
@@ -74,22 +101,50 @@ layout: null
           <div>
             <article id="vila">
               <div>
-                <h3 data-i18n="timeline.vila.title">维拉康养机器人</h3>
-                <p data-i18n="timeline.vila">用户问完能不能和家人视频，又问“第一次怎么设置？”我用这类对话微调模型，逐轮核对机器人能否听懂追问，按手册给出正确的操作步骤。</p>
+                <div class="project-heading">
+                  <h3 data-i18n="timeline.vila.title">维拉康养机器人</h3>
+                  <span data-i18n="timeline.vila.topic">大语言模型微调与智能交互</span>
+                </div>
+                <p data-i18n="timeline.vila">面向家庭康养场景的智能语音交互系统，涵盖家居设备控制、自然语言指令理解与多轮产品问答。结合 BERT 语义匹配、知识检索与大语言模型领域微调，开展上下文理解、连续追问与回答准确性的专项评测。</p>
+                <ul class="project-tags" lang="en">
+                  <li>LLM Fine-tuning</li>
+                  <li>BERT</li>
+                  <li>Information Retrieval</li>
+                  <li>Multi-turn Dialogue</li>
+                </ul>
               </div>
-              <img src="assets/projects/dialogue.svg" alt="">
+              <img src="assets/projects/vila-video-call.png" alt="">
             </article>
             <article id="panda">
               <div>
-                <h3 data-i18n="timeline.panda.title">熊猫智能公交</h3>
-                <p data-i18n="timeline.panda">我微调中文 BERT，从乘客的提问里识别查询意图和站名。遇到答错路线的情况，我会对照人工转写和语音识别结果，找出系统是听错了站名，还是判断错了方向。</p>
+                <div class="project-heading">
+                  <h3 data-i18n="timeline.panda.title">熊猫智能公交</h3>
+                  <span data-i18n="timeline.panda.topic">车载语音交互与语义理解</span>
+                </div>
+                <p data-i18n="timeline.panda">面向智能公交的车载语音问答系统，支持线路查询、站点识别与乘车信息咨询。基于中文 BERT 微调实现意图分类与站点实体抽取，结合车辆行驶方向、实时站序与线路信息，处理动态乘车场景下的语义理解与信息查询。</p>
+                <ul class="project-tags" lang="en">
+                  <li>NLP</li>
+                  <li>BERT</li>
+                  <li>Intent Classification</li>
+                  <li>NER</li>
+                </ul>
               </div>
-              <img src="assets/projects/route.svg" alt="">
+              <img src="assets/projects/panda-bus-tianjin.jpg" alt="">
             </article>
             <article id="deepvogue">
               <div>
-                <h3 lang="en">DeepVogue</h3>
-                <p data-i18n="timeline.deepvogue">我训练模型识别服装的品类、领型、颜色等属性，并组织设计师盲评生成的时装画。团队在 2019 年中国国际服装设计创新大赛中获得亚军和最受大众欢迎奖。</p>
+                <div class="project-heading">
+                  <h3 lang="en">DeepVogue</h3>
+                  <span data-i18n="timeline.deepvogue.topic">AI 服饰辅助设计</span>
+                </div>
+                <p data-i18n="timeline.deepvogue">融合计算机视觉与生成式深度学习的服饰商品企划辅助设计系统。基于 ResNet-50 构建多任务服饰属性分类模型，结合生成式对抗网络（GAN）与神经风格迁移技术，探索服装款式生成、面料纹理迁移与设计元素重组。</p>
+                <p class="project-award" data-i18n="timeline.deepvogue.award">获 2019 年中国国际服装设计创新大赛亚军及最受大众欢迎奖。</p>
+                <ul class="project-tags" lang="en">
+                  <li>Computer Vision</li>
+                  <li>Multi-task Learning</li>
+                  <li>GAN</li>
+                  <li>Style Transfer</li>
+                </ul>
                 <a class="paper-link" href="index.html#deepvogue"><span data-i18n="timeline.deepvogue.link">查看参赛作品与报道</span> <span aria-hidden="true">→</span></a>
               </div>
               <img src="assets/projects/deepvogue-runway.jpg" alt="">
@@ -97,7 +152,7 @@ layout: null
           </div>
         </section>
       </div>
-      <p class="photo-credit" data-i18n="timeline.credit">DeepVogue 走秀照片来自《香港商报》。</p>
+      <p class="photo-credit" data-i18n="timeline.credit">Wigain Flow 展会照片来自秋果计划，GR-1 演示画面来自傅利叶智能（机器人大讲堂刊载），维拉配图来自新浪上海。熊猫公交照片由《新京报》记者姜慧梓拍摄，DeepVogue 走秀照片来自《香港商报》。</p>
     </main>
 
     {% include paper-footer.html %}

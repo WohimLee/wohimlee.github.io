@@ -1,0 +1,39 @@
+<div class="timeline">
+  {% for group in site.data.project_groups %}
+    <section aria-labelledby="{{ group.id | escape }}">
+      <h2 id="{{ group.id | escape }}">
+        <span data-i18n="job.{{ group.id }}.dates">{{ group.dates | escape }}</span>
+        <span data-i18n="job.{{ group.id }}.company">{{ group.company | escape }}</span>
+      </h2>
+      <div>
+        {% for card in group.cards %}
+          <article id="{{ card.id | escape }}">
+            <div>
+              <div class="project-heading">
+                <h3 lang="en"{% if card.name_key %} data-i18n="{{ card.name_key | escape }}"{% endif %}>{{ card.name | escape }}</h3>
+                <span data-i18n="timeline.{{ card.id }}.topic">{{ card.topic | escape }}</span>
+              </div>
+              <p data-i18n="timeline.{{ card.id }}">{{ card.intro | escape }}</p>
+              {% if card.award %}
+                <p class="project-award" data-i18n="timeline.{{ card.id }}.award">{{ card.award | escape }}</p>
+              {% endif %}
+              <ul class="project-tags" lang="en">
+                {% for tag in card.tags %}
+                  <li>{{ tag | escape }}</li>
+                {% endfor %}
+              </ul>
+              {% if card.href %}
+                {% assign external = card.href | slice: 0, 8 %}
+                <a class="paper-link" href="{{ card.href | escape }}"{% if external == 'https://' %} target="_blank" rel="noopener noreferrer"{% endif %}>
+                  <span data-i18n="timeline.{{ card.id }}.link">{{ card.link | escape }}</span>
+                  <span aria-hidden="true">{% if external == 'https://' %}↗{% else %}→{% endif %}</span>
+                </a>
+              {% endif %}
+            </div>
+            <img src="assets/projects/{{ card.image | escape }}" alt="{{ card.alt | escape }}">
+          </article>
+        {% endfor %}
+      </div>
+    </section>
+  {% endfor %}
+</div>

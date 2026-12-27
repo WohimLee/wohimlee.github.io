@@ -33,7 +33,8 @@ Use `Wohim-Resume/05_website_content/` for all site copy and media. See [the con
 - `index.html` — selects the homepage template
 - `_includes/homepages/black.html` — original homepage
 - `_includes/homepages/academic.html` and `academic.css` in the same folder — shared markup and styles for both academic designs
-- `projects.html` and `projects.css` — project timeline grouped by employment dates. Featured entries link to the matching project IDs on the academic homepages.
+- `projects.html` and `projects.css` — project timeline grouped by employment dates. All cards use the same heading style, independent of the page language.
+- `_includes/project-timeline.html` — one card template for every entry in `_data/project_groups.yml`. Regenerate the data, covers and translations with `uv run scripts/sync_project_cards.py` in the parent repository.
 - `_includes/paper-header.html` and `_includes/paper-footer.html` — navigation shared by the academic homepages and timeline
 - `_includes/homepages/nexa.svg` — inline diagram for the NEXA project
 - `paper.css` — typography, navigation, work history, and education shared by the academic homepages

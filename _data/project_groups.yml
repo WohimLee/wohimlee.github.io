@@ -1,0 +1,88 @@
+- id: qiuguo
+  company: 秋果计划
+  dates: 2026.03 — 至今
+  cards:
+  - id: nexa
+    name: Wigain NEXA
+    topic: 全模态实时个人跨端智能体
+    intro: 面向 AI 智能眼镜的实时多模态智能体，融合第一视角视觉理解、流式语音交互与复杂任务执行。采用 Reflex 与 Cortex 双通路架构，通过多模态推理、动态任务路由与端云协同，实现实时交互与长程任务的并行处理。
+    tags:
+    - Multimodal LLM
+    - Agent Runtime
+    - Real-time Inference
+    - Edge-Cloud
+    image: wigain-wuzhen.webp
+    alt: ''
+    href: index.html#nexa
+    link: 查看架构与发布资料
+  - id: engineering
+    name: AI Native System
+    topic: AI 研发与组织协作体系
+    intro: 面向复杂软件系统的 AI-Native 研发体系，覆盖需求分析、架构设计、编码实施、测试验证与版本交付。结合 Spec 驱动开发、Context Engineering 与 Harness Engineering，构建多智能体协同研发及自动化验证流程。
+    tags:
+    - Coding Agent
+    - Multi-Agent
+    - Context Engineering
+    - Harness Engineering
+    image: ai-native-system.svg
+    alt: Spec + Context → Agent Orchestrator → Code · Test · Review
+- id: onehot
+  company: 独热编码
+  dates: 2023.09 — 2026.03
+  cards:
+  - id: fourier
+    name_key: timeline.fourier.title
+    name: Fourier GR-X
+    topic: 通用人形机器人
+    intro: 面向人形机器人的端到端视觉感知与空间理解系统，融合多视角图像特征、鸟瞰视图（BEV）与 Transformer 时空建模技术，实现三维占用预测、动态目标检测与连续跟踪。感知方案于 2024 年在傅利叶 GR-1 室外行走演示中公开展示。
+    tags:
+    - Computer Vision
+    - BEV
+    - Transformer
+    - 3D Occupancy
+    image: gr1-outdoor.jpg
+    alt: ''
+    href: https://www.youtube.com/watch?v=qJ7ypt35Qls
+    link: 观看 GR-1 室外行走演示
+- id: deepblue
+  company: 深兰科技
+  dates: 2017.06 — 2023.08
+  cards:
+  - id: vila
+    name_key: timeline.vila.title
+    name: Vila
+    topic: 深兰家庭康养机器人
+    intro: 面向家庭康养场景的智能语音交互系统，涵盖家居设备控制、自然语言指令理解与多轮产品问答。结合 BERT 语义匹配、知识检索与大语言模型领域微调，开展上下文理解、连续追问与回答准确性的专项评测。
+    tags:
+    - LLM Fine-tuning
+    - BERT
+    - Information Retrieval
+    - Multi-turn Dialogue
+    image: vila-video-call.png
+    alt: ''
+  - id: panda
+    name_key: timeline.panda.title
+    name: DeepBlue Panda
+    topic: 深兰智能公交车
+    intro: 面向智能公交的车载语音问答系统，支持线路查询、站点识别与乘车信息咨询。基于中文 BERT 微调实现意图分类与站点实体抽取，结合车辆行驶方向、实时站序与线路信息，处理动态乘车场景下的语义理解与信息查询。
+    tags:
+    - NLP
+    - BERT
+    - Intent Classification
+    - NER
+    image: panda-bus-tianjin.jpg
+    alt: ''
+  - id: deepvogue
+    name: DeepVogue
+    topic: 服装辅助设计系统
+    intro: 融合计算机视觉与生成式深度学习的服饰商品企划辅助设计系统。基于 ResNet-50 构建多任务服饰属性分类模型，结合生成式对抗网络（GAN）与神经风格迁移技术，探索服装款式生成、面料纹理迁移与设计元素重组。
+    tags:
+    - Computer Vision
+    - Multi-task Learning
+    - GAN
+    - Style Transfer
+    image: deepvogue-runway.jpg
+    alt: ''
+    award: 获 2019 年中国国际服装设计创新大赛亚军及最受大众欢迎奖。
+    href: index.html#deepvogue
+    link: 查看参赛作品与报道

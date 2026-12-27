@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="title desc">
+  <title id="title">AI Native System</title>
+  <desc id="desc">The orchestrator uses a specification and shared context to coordinate coding, testing and review agents.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.8" fill="#bacfc6"/>
+    </pattern>
+    <linearGradient id="band" x2="1" y2=".25">
+      <stop stop-color="#143d36"/>
+      <stop offset="1" stop-color="#286653"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#467564"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" rx="16" fill="#e8efeb"/>
+  <rect width="800" height="450" rx="16" fill="url(#grid)"/>
+  <g stroke="#467564" stroke-width="5" fill="none" marker-end="url(#arrow)">
+    <path d="M228 111V159"/>
+    <path d="M572 111V159"/>
+    <path d="M280 254V265Q280 280 265 280H179Q164 280 164 295V307"/>
+    <path d="M400 254V307"/>
+    <path d="M520 254V265Q520 280 535 280H621Q636 280 636 295V307"/>
+  </g>
+  <g stroke="#91afa2" stroke-width="3" fill="#fcfdfa">
+    <rect x="82" y="31" width="292" height="80" rx="16"/>
+    <rect x="426" y="31" width="292" height="80" rx="16"/>
+    <rect x="58" y="311" width="212" height="110" rx="16"/>
+    <rect x="294" y="311" width="212" height="110" rx="16"/>
+    <rect x="530" y="311" width="212" height="110" rx="16"/>
+  </g>
+  <rect x="105" y="163" width="590" height="91" rx="18" fill="url(#band)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" stroke="#296453">
+    <path d="M136 47H163L177 61V94H136ZM161 48V63H176M146 73H166M146 83H160"/>
+    <path transform="translate(-12 0)" d="M473 60 499 47 525 60 499 73ZM473 71 499 84 525 71M473 82 499 95 525 82"/>
+    <g stroke="#ad672d">
+      <path d="M150 329 135 344 150 359M178 329 193 344 178 359M168 326 160 362"/>
+      <path d="M389 326H411M394 327V337L379 356Q377 362 383 362H417Q423 362 421 356L406 337V327M388 347H412"/>
+      <circle cx="632" cy="341" r="16"/>
+      <path d="M644 353 655 364M625 340 630 345 639 336"/>
+    </g>
+    <g stroke="#b8e7cc" transform="translate(-9 0)">
+      <path d="M193 192V206H171V219M193 206V219M193 206H215V219"/>
+      <circle cx="193" cy="186" r="6"/><circle cx="171" cy="225" r="6"/>
+      <circle cx="193" cy="225" r="6"/><circle cx="215" cy="225" r="6"/>
+    </g>
+  </g>
+  <g font-family="Helvetica Neue, Arial, sans-serif" font-size="41" font-weight="600" text-anchor="middle" fill="#163e35">
+    <text x="256" y="85">Spec</text>
+    <text x="609" y="85">Context</text>
+    <text x="438" y="223" fill="white" font-size="44">Agent Orchestrator</text>
+    <text x="164" y="404">Code</text>
+    <text x="400" y="404">Test</text>
+    <text x="636" y="404">Review</text>
+  </g>
+</svg>

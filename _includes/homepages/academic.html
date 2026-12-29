@@ -36,10 +36,17 @@
         <h2 id="work-title" data-i18n="academic.work">代表项目</h2>
         <div class="projects">
           {% capture project_attributes %}{% if include.variant == 'feature' %}open{% else %}name="work"{% endif %}{% endcapture %}
+          {% capture project_action %}
+              <span class="project-action">
+                <span data-i18n="academic.expand">展开</span>
+                <span data-i18n="academic.collapse">收起</span>
+              </span>
+          {% endcapture %}
           <details id="nexa" {{ project_attributes }}>
             <summary>
               <span class="project-name" lang="en" data-i18n="project.nexa.name">Wigain NEXA</span>
               <span class="project-topic" data-i18n="project.nexa.topic">全模态实时个人跨端智能体</span>
+              {{ project_action }}
             </summary>
             <div class="project-body">
               <div class="project-copy">
@@ -82,6 +89,7 @@
             <summary>
               <span class="project-name" data-i18n="project.fourier.name">Fourier GR-X</span>
               <span class="project-topic" data-i18n="project.fourier.topic">通用人形机器人</span>
+              {{ project_action }}
             </summary>
             <div class="project-body">
               <div class="project-copy">
@@ -124,6 +132,7 @@
             <summary>
               <span class="project-name" lang="en">DeepVogue</span>
               <span class="project-topic" data-i18n="project.deepvogue.topic">服装辅助设计系统</span>
+              {{ project_action }}
             </summary>
             <div class="project-body">
               <div class="project-copy">

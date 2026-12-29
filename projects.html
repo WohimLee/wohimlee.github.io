@@ -1,35 +1,14 @@
----
-layout: null
----
 <!doctype html>
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="format-detection" content="telephone=no">
-    <meta name="description" content="李和谦在秋果计划、独热编码与深兰科技的项目记录，涵盖多模态智能体、人形机器人环境感知、语音交互与计算机视觉。">
-    <meta name="theme-color" content="#f7f8f5">
-    <title>项目经历 — 李和谦</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="paper.css">
-    <link rel="stylesheet" href="projects.css">
-    <script src="i18n.js" defer></script>
-    <script src="app.js" defer></script>
+    <meta name="robots" content="noindex">
+    <title>个人经历 — 李和谦</title>
+    <script>location.replace('experience.html' + location.search + location.hash)</script>
+    <noscript><meta http-equiv="refresh" content="0; url=experience.html"></noscript>
   </head>
-  <body class="paper archive" data-page="projects">
-    <a class="skip-link" href="#main" data-i18n="skip.main">跳到主要内容</a>
-    {% include paper-header.html archive='true' %}
-
-    <main id="main">
-      <div class="timeline-heading">
-        <h1 data-i18n="timeline.title">项目经历</h1>
-        <a class="paper-link" href="index.html"><span aria-hidden="true">←</span> <span data-i18n="nav.back">返回主页</span></a>
-      </div>
-
-      {% include project-timeline.html %}
-      <p class="photo-credit" data-i18n="timeline.credit">Wigain Flow 展会照片来自秋果计划，GR-1 演示画面来自傅利叶智能（机器人大讲堂刊载），维拉配图来自新浪上海。熊猫公交照片由《新京报》记者姜慧梓拍摄，DeepVogue 走秀照片来自《香港商报》。</p>
-    </main>
-
-    {% include paper-footer.html %}
+  <body>
+    <a href="experience.html">个人经历 / <span lang="en">Experience</span></a>
   </body>
 </html>

@@ -33,10 +33,7 @@
       </section>
 
       <section class="work" id="work" aria-labelledby="work-title">
-        <div class="work-heading">
-          <h2 id="work-title" data-i18n="academic.work">精选项目</h2>
-          <a class="paper-link" href="projects.html"><span data-i18n="academic.allProjects">查看全部项目</span> <span aria-hidden="true">→</span></a>
-        </div>
+        <h2 id="work-title" data-i18n="academic.work">代表项目</h2>
         <div class="projects">
           {% capture project_attributes %}{% if include.variant == 'feature' %}open{% else %}name="work"{% endif %}{% endcapture %}
           <details id="nexa" {{ project_attributes }}>

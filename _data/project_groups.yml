@@ -44,6 +44,19 @@
     alt: ''
     href: https://www.youtube.com/watch?v=qJ7ypt35Qls
     link: 观看 GR-1 室外行走演示
+  - id: b2b
+    name: AI-B2B
+    topic: 跨境贸易数字员工平台
+    intro: 面向跨境贸易的多智能体方案，覆盖询盘接待、商品推荐、客户核验与商机跟进。系统根据买家提供的图文检索商品，在多轮对话中跟踪规格、数量和目的地的变化，核对起订量与报价条件后生成回复草稿。
+    tags:
+    - Multi-Agent
+    - Multimodal Retrieval
+    - Recommendation
+    - CRM
+    image: ai-b2b-workbench.png
+    alt: ''
+    href: https://aib2b.com/zh-CN/index
+    link: 访问 AI-B2B 官网
 - id: deepblue
   company: 深兰科技
   dates: 2017.06 — 2023.08

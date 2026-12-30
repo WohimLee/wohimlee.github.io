@@ -1,6 +1,7 @@
 - id: qiuguo
   company: 秋果计划
   dates: 2026.03 — 至今
+  business: AI 智能穿戴与 XR 行业应用
   cards:
   - id: nexa
     name: Wigain NEXA
@@ -29,6 +30,7 @@
 - id: onehot
   company: 独热编码
   dates: 2023.09 — 2026.03
+  business: 企业级大模型应用开发与交付
   cards:
   - id: b2b
     name: AI-B2B
@@ -60,6 +62,7 @@
 - id: deepblue
   company: 深兰科技
   dates: 2017.06 — 2023.08
+  business: 自动驾驶、机器人与工业智能化
   cards:
   - id: vila
     name_key: timeline.vila.title

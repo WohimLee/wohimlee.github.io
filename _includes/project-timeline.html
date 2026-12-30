@@ -4,6 +4,7 @@
       <h2 id="{{ group.id | escape }}">
         <span data-i18n="job.{{ group.id }}.dates">{{ group.dates | escape }}</span>
         <span data-i18n="job.{{ group.id }}.company">{{ group.company | escape }}</span>
+        <span class="company-note" data-i18n="timeline.{{ group.id }}.business">{{ group.business | escape }}</span>
       </h2>
       <div>
         {% for card in group.cards %}

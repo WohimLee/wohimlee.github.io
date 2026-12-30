@@ -21,6 +21,8 @@
 .academic summary::-webkit-details-marker { display: none; }
 .academic .project-action {
   display: grid;
+  align-items: center;
+  column-gap: 5px;
   text-align: right;
   white-space: nowrap;
   color: var(--accent);
@@ -29,6 +31,8 @@
 }
 /* Reserve the wider label so toggling never shifts the project title or topic. */
 .academic .project-action span { grid-area: 1 / 1; }
+.academic .project-action svg { grid-area: 1 / 2; }
+.academic details[open] .project-action svg { transform: rotate(180deg); }
 .academic details[open] .project-action [data-i18n="academic.expand"],
 .academic details:not([open]) .project-action [data-i18n="academic.collapse"] { visibility: hidden; }
 .academic .project-name {
@@ -83,6 +87,7 @@
 .academic a.resource:hover { text-decoration: none; color: var(--accent); }
 .resource:is(:hover, :focus-visible) .resource-title { text-decoration: underline; text-underline-offset: .22em; }
 @media (prefers-reduced-motion: no-preference) {
+  .academic .project-action svg { transition: transform 180ms ease; }
   .cover img { transition: transform .35s ease; }
   .resource:is(:hover, :focus-visible) img { transform: scale(1.045); }
 }
